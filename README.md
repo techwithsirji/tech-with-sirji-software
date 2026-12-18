@@ -28,3 +28,6 @@ Go to the **Releases** section and download the file for your device:
 
 - Website: https://muse.ai/s/tech-with-sirji-website-uxq6xyzxexlcivxs/qcFgxu0nnb47ezLN9PS-zh-gV4Xf6qlXVdPtega-ZfY
 - Telegram: https://t.me/techwithsirji
+- Google Drive: https://drive.google.com/drive/folders/16MI2AUgRqkPd_ugkFRorJVnTnw2tG3C7
+- YouTube: https://www.youtube.com/@TechWithSirjiOfficial
+- Instagram: https://www.instagram.com/techwithsirji
