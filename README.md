@@ -6,36 +6,34 @@ Free software downloads by Tech With Sirji — for **Android + Windows**, and it
 
 ## 📥 Direct Download
 
-Click a download link below and the file will download directly.
+Click a **Download** button below and the file will download directly.
 
 | Software | What it does | Android Download | Windows Download |
 | --- | --- | --- | --- |
-| **K POS** | Shop billing and point-of-sale | [⬇️ KPOS8.apk](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KPOS8.apk) | [⬇️ KPOS-Sirji51.exe](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KPOS-Sirji51.exe) |
-| **K Keyboard** | Easy typing keyboard | [⬇️ KKeyboard58.apk](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KKeyboard58.apk) | — |
-| **K VIN** | Vehicle VIN check and details | [⬇️ KVin5.apk](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KVin5.apk) | [⬇️ VIN-Sirji21.exe](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/VIN-Sirji21.exe) |
-| **K Garage** | Garage and workshop management | [⬇️ KGarage6.apk](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KGarage6.apk) | [⬇️ KGarage-Sirji7.exe](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KGarage-Sirji7.exe) |
-| **K Rent** | Rent-a-car management | [⬇️ KRent3.apk](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KRent3.apk) | [⬇️ KRent-Sirji4.exe](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KRent-Sirji4.exe) |
-| **K Label** | Make and print labels | [⬇️ KLabel3.apk](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KLabel3.apk) | [⬇️ KLabel-Sirji7.exe](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KLabel-Sirji7.exe) |
-| **K Salary** | Salary calculation | [⬇️ KSalary3.apk](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KSalary3.apk) | — |
-| **K PDF** | Create and manage PDF files | [⬇️ KPDF4.apk](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KPDF4.apk) | [⬇️ KPDF-Sirji5.exe](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KPDF-Sirji5.exe) |
+| **K POS** | Shop billing and point-of-sale | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KPOS8.apk)<br>`KPOS8.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KPOS-Sirji51.exe)<br>`KPOS-Sirji51.exe` |
+| **K Keyboard** | Easy typing keyboard | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KKeyboard58.apk)<br>`KKeyboard58.apk` | — |
+| **K VIN** | Vehicle VIN check and details | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KVin5.apk)<br>`KVin5.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/VIN-Sirji21.exe)<br>`VIN-Sirji21.exe` |
+| **K Garage** | Garage and workshop management | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KGarage6.apk)<br>`KGarage6.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KGarage-Sirji7.exe)<br>`KGarage-Sirji7.exe` |
+| **K Rent** | Rent-a-car management | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KRent3.apk)<br>`KRent3.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KRent-Sirji4.exe)<br>`KRent-Sirji4.exe` |
+| **K Label** | Make and print labels | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KLabel3.apk)<br>`KLabel3.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KLabel-Sirji7.exe)<br>`KLabel-Sirji7.exe` |
+| **K Salary** | Salary calculation | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KSalary3.apk)<br>`KSalary3.apk` | — |
+| **K PDF** | Create and manage PDF files | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KPDF4.apk)<br>`KPDF4.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KPDF-Sirji5.exe)<br>`KPDF-Sirji5.exe` |
 
-- **Android:** download the `.apk` file
-- **Windows:** download the `.exe` file
+- **Android:** Download the `.apk` file.
+- **Windows:** Download the `.exe` file.
 
 > Note: Windows files need the .NET 8 Desktop Runtime installed once on your PC.
 
-## 🔗 All Downloads
+## 📦 All Downloads
 
 - **GitHub Release v1.0:** https://github.com/techwithsirji/tech-with-sirji-software/releases/tag/v1.0
 - **Google Drive:** https://drive.google.com/drive/folders/16MI2AUgRqkPd_ugkFRorJVnTnw2tG3C7
 
-## 🌐 Links
+## 🔗 Links
 
-- **Website:** https://muse.ai/s/tech-with-sirji-website-uxq6xyzxexlcivxs/qcFgxu0nnb47ezLN9PS-zh-gV4Xf6qlXVdPtega-ZfY
+- **Website:** https://muse.ai/s/tech-with-sirji-website-uxq6xyzxexlcivxs/qcFgxu0nnb47ezLN9PS-zh-gV4Xf6qlXVdPtega-Z
 - **Telegram:** [t.me/techwithsirji](https://t.me/techwithsirji)
 - **YouTube:** [@TechWithSirjiOfficial](https://www.youtube.com/@TechWithSirjiOfficial)
 - **Instagram:** [@techwithsirji](https://www.instagram.com/techwithsirji)
-
----
 
 ⭐ All software is free and works offline. Thank you for visiting!
