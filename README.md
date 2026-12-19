@@ -31,7 +31,7 @@ Click a **Download** button below and the file will download directly.
 
 ## 🔗 Links
 
-- **Website:** https://muse.ai/s/tech-with-sirji-website-uxq6xyzxexlcivxs/qcFgxu0nnb47ezLN9PS-zh-gV4Xf6qlXVdPtega-Z
+- **Website:** https://muse.ai/s/tech-with-sirji-website-uxq6xyzxexlcivxs/qcFgxu0nnb47ezLN9PS-zh-gV4Xf6qlXVdPtega-ZfY
 - **Telegram:** [t.me/techwithsirji](https://t.me/techwithsirji)
 - **YouTube:** [@TechWithSirjiOfficial](https://www.youtube.com/@TechWithSirjiOfficial)
 - **Instagram:** [@techwithsirji](https://www.instagram.com/techwithsirji)
