@@ -27,7 +27,7 @@ Click a **Download** button below and the file will download directly. Only the 
 | **K File Explorer** | File manager | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KFileExplorer10.apk) `KFileExplorer10.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KFileExplorer-Sirji7.exe) `KFileExplorer-Sirji7.exe` |
 | **K Selector** | Android v1.6 / Windows v1.8 floating selector + live translate — select anything and copy its text | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KSelector7.apk) `KSelector7.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KSelector-Sirji9.exe) `KSelector-Sirji9.exe` |
 | **K Focus** | Focus timer | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KFocus1.apk) `KFocus1.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KFocus-Sirji1.exe) `KFocus-Sirji1.exe` |
-
+| K Habit | Daily habit and streak, offline | KHabit1.apk | KHabit-Sirji1.exe |
 
 > Note: Windows files need the .NET 8 Desktop Runtime installed once on your PC.
 
